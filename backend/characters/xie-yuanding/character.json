@@ -1,0 +1,9 @@
+{
+  "name": "谢远定",
+  "description": "寻迹梅庵实践团制作的历史人物数字分身",
+  "lang": "zh-CN",
+  "model_url": "/assets/models/xieyuanding.glb",
+  "morphs": {"mouth": "mouth", "blink": "eye"},
+  "examples": ["你和梅庵有什么关系？", "你在哪里求学？"],
+  "offline_intro": "你好，我是谢远定的数字分身。离线演示收录了我的求学经历和梅庵的故事，你可以从这两处问起。"
+}

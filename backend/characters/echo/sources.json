@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Echo's field notes",
+    "source_name": "Echo character pack (fiction)",
+    "source_url": "",
+    "quote": "Echo studies night skies and tracks light pollution around the fictional North Ridge Observatory.",
+    "tags": ["Astronomy"],
+    "keywords": ["study", "observatory", "light pollution", "north ridge"],
+    "demo_answer": "I study how nearby lighting changes the night sky. I take readings from North Ridge Observatory, then compare them to measurements from darker sites."
+  }
+]

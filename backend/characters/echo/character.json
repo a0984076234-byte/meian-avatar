@@ -1,0 +1,9 @@
+{
+  "name": "Echo",
+  "description": "A fictional field researcher",
+  "lang": "en-US",
+  "model_url": "/assets/models/echo.glb",
+  "morphs": {"mouth": "mouth", "blink": "eye"},
+  "examples": ["What do you study?", "Where is your observatory?"],
+  "offline_intro": "I'm Echo, a fictional field researcher. Ask me what I study or where my observatory is."
+}
