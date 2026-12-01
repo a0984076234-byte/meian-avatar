@@ -2,7 +2,7 @@
 
 **A configurable 3D avatar system with source-grounded dialogue, speech synthesis, and browser-side facial animation.**
 
-[简体中文](README.zh-CN.md) · [Architecture and evaluation](docs/architecture.md) · [Credits and asset terms](ASSETS.md) · [Demo recording](https://github.com/a0984076234-byte/meian-avatar/releases/tag/v0.1.0)
+[简体中文](README.zh-CN.md) · [Architecture and evaluation](docs/architecture.md) · [Credits and asset terms](ASSETS.md) · [Demo recording](https://github.com/Faker-Yu/meian-avatar/releases/tag/v0.1.0)
 
 ![Meian Avatar showing the 3D character, dialogue, and expanded references](docs/studio.png)
 
